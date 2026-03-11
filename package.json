@@ -1,11 +1,11 @@
 {
-  "name": "cc-recommender",
+  "name": "@iflow-mcp/yuji0809-cc-recommender",
   "version": "0.9.0",
   "description": "MCP server for recommending Claude Code skills, plugins, and MCP servers",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "cc-recommender": "./dist/index.js"
+    "iflow-mcp_yuji0809-cc-recommender": "./dist/index.js"
   },
   "scripts": {
     "build": "tsc",
